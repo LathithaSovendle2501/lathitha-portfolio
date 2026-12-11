@@ -128,6 +128,7 @@ header {
     transform: translateY(-3px);
 }
 
+
 .profile-image {
     width: 300px;
     height: 300px;
@@ -135,10 +136,17 @@ header {
     background: linear-gradient(145deg, #F2BFD5, #D9EDFF);
     border: 8px solid white;
     box-shadow: 0 15px 40px rgba(80, 60, 100, 0.12);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
 }
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
 
 /* GENERAL SECTIONS */
 section:not(.hero) {
